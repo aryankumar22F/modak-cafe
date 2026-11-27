@@ -1,0 +1,6 @@
+{
+  "name": "Modak-Cafe n Restaurant",
+  "description": "Modak-Cafe n Restaurant in Sanawad - Good Food...Good Life since May 2022.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
